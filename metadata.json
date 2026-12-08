@@ -1,0 +1,6 @@
+{
+  "name": "SpendSense",
+  "description": "Mindful student wallet, autonomous enterprise finance, and startup launchpad powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

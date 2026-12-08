@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-success: #2E6F4E;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #D3F4DF;
+  --color-on-success-container: #0B3B24;
+  --color-warning: #8C5A00;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FFE8C2;
+  --color-on-warning-container: #4A2E00;
+
+  --color-light-primary: #00666B;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #008287;
+  --color-light-on-primary-container: #F3FFFF;
+  --color-light-secondary: #3F674F;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #BEEACC;
+  --color-light-on-secondary-container: #436B53;
+  --color-light-tertiary: #455E79;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #5E7792;
+  --color-light-on-tertiary-container: #FDFCFF;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #F6FAFC;
+  --color-light-on-background: #181C1E;
+  --color-light-surface: #F6FAFC;
+  --color-light-surface-dim: #D6DBDD;
+  --color-light-surface-bright: #F6FAFC;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F0F4F6;
+  --color-light-surface-container: #EAEEF0;
+  --color-light-surface-container-high: #E5E9EB;
+  --color-light-surface-container-highest: #DFE3E5;
+  --color-light-on-surface: #181C1E;
+  --color-light-surface-variant: #D8E5E5;
+  --color-light-on-surface-variant: #3D4949;
+  --color-light-outline: #6D797A;
+  --color-light-outline-variant: #BCC9C9;
+
+  --color-dark-primary: #6DD6DC;
+  --color-dark-on-primary: #003739;
+  --color-dark-primary-container: #2A9FA5;
+  --color-dark-on-primary-container: #001F20;
+  --color-dark-secondary: #A5D1B4;
+  --color-dark-on-secondary: #0E3723;
+  --color-dark-secondary-container: #29513B;
+  --color-dark-on-secondary-container: #97C2A6;
+  --color-dark-tertiary: #AFC9E8;
+  --color-dark-on-tertiary: #18324B;
+  --color-dark-tertiary-container: #7A93B0;
+  --color-dark-on-tertiary-container: #001C33;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+  --color-dark-background: #0F1416;
+  --color-dark-on-background: #DFE3E5;
+  --color-dark-surface: #0F1416;
+  --color-dark-surface-dim: #0F1416;
+  --color-dark-surface-bright: #353A3C;
+  --color-dark-surface-container-lowest: #0A0F11;
+  --color-dark-surface-container-low: #181C1E;
+  --color-dark-surface-container: #1C2022;
+  --color-dark-surface-container-high: #262B2C;
+  --color-dark-surface-container-highest: #313637;
+  --color-dark-on-surface: #DFE3E5;
+  --color-dark-surface-variant: #3D4949;
+  --color-dark-on-surface-variant: #BCC9C9;
+  --color-dark-outline: #879394;
+  --color-dark-outline-variant: #3D4949;
+
+  --font-display: "Outfit", sans-serif;
+  --font-headline: "Outfit", sans-serif;
+  --font-title: "Hanken Grotesk", sans-serif;
+  --font-body: "Hanken Grotesk", sans-serif;
+  --font-label: "Hanken Grotesk", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+.heatmap-grid {
+  display: grid;
+  grid-template-columns: repeat(16, minmax(0, 1fr));
+  gap: 4px;
+}
+
+@media (max-width: 640px) {
+  .heatmap-grid {
+    grid-template-columns: repeat(10, minmax(0, 1fr));
+  }
+}
